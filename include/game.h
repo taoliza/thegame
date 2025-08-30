@@ -3,8 +3,7 @@
 #include "raylib.h"
 
 typedef struct {
-    Vector2 player_pos;
-    float player_speed;
+    int dummy; // placeholder; real state is static inside game.c
 } game_state_t;
 
 void game_init(game_state_t* g);
